@@ -1,0 +1,1 @@
+{"file_id":"516eb47f-d9b1-423c-8fbb-15767f7225e2","status":"RESTORED","restored_key":"restored/CWFB-BISSEMBAYEVA-RUN01/516eb47f-d9b1-423c-8fbb-15767f7225e2/sample.txt","sha256":"5326a921911ca6009035db9d91ce7b4c27dc30d425dcc7722e4f6a3e2579471b"}

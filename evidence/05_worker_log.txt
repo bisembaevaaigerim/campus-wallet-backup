@@ -1,0 +1,2 @@
+backup-worker-1-1  | 2026-12-07 12:16:02,966 INFO starting worker=worker-1 run=CWFB-BISSEMBAYEVA-RUN01
+backup-worker-1-1  | 2026-12-07 12:20:14,485 INFO backup verified file=516eb47f-d9b1-423c-8fbb-15767f7225e2 attempts=1
