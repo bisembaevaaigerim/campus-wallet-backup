@@ -1,0 +1,21 @@
+T0 upload 06:33:50
+{"file_id":"c4a1cbbb-33ee-4813-ba15-5e15c05fb25f","sha256":"9fe1a4ae8e4ca9862244e11618dea7e0b250e64f92a89132d5e537af803e4c5a","status":"UPLOADED","run_id":"CWFB-BISSEMBAYEVA-RUN01"}T1 job claimed 06:33:53
+                job_id                |  status  | worker_id | attempts |          lease_until          
+--------------------------------------+----------+-----------+----------+-------------------------------
+ db6c4314-b7f0-492c-8b84-1b608b38a540 | RUNNING  | worker-1  |        1 | 2026-12-19 01:34:06.228978+00
+ 4ffa48e8-b986-4922-ae6d-b4bae48babd0 | VERIFIED | worker-1  |        1 | 
+ a305bef4-e9b3-4042-af58-92aa550e842c | VERIFIED | worker-2  |        1 | 
+(3 rows)
+
+T2 worker-1 killed 06:33:54
+NAME                                     IMAGE                                  COMMAND                  SERVICE           CREATED         STATUS                  PORTS
+campus-wallet-backup-backup-worker-2-1   campus-wallet-backup-backup-worker-2   "python -m app.worker"   backup-worker-2   2 minutes ago   Up Less than a second   8000/tcp
+T3 after lease expiry 06:34:58
+                job_id                |  status  | worker_id | attempts | lease_until 
+--------------------------------------+----------+-----------+----------+-------------
+ db6c4314-b7f0-492c-8b84-1b608b38a540 | VERIFIED | worker-2  |        2 | 
+ 4ffa48e8-b986-4922-ae6d-b4bae48babd0 | VERIFIED | worker-1  |        1 | 
+ a305bef4-e9b3-4042-af58-92aa550e842c | VERIFIED | worker-2  |        1 | 
+(3 rows)
+
+{"file":{"file_id":"c4a1cbbb-33ee-4813-ba15-5e15c05fb25f","run_id":"CWFB-BISSEMBAYEVA-RUN01","owner_name":"lease-test","original_name":"lease-test.txt","file_kind":"UPLOAD","transfer_id":null,"sha256":"9fe1a4ae8e4ca9862244e11618dea7e0b250e64f92a89132d5e537af803e4c5a","size_bytes":67,"status":"BACKED_UP"},"backup_job":{"status":"VERIFIED","worker_id":"worker-2","attempts":2,"last_error":null}}
