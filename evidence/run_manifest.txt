@@ -1,0 +1,74 @@
+Campus Wallet with File Backup - run manifest (final project, CSS4004)
+
+Student name / student ID: Bissembayeva Aigerim / S23068855
+
+RUN_ID: CWFB-BISSEMBAYEVA-RUN01
+
+Git repository: https://github.com/bisembaevaaigerim/campus-wallet-backup
+
+Final commit hash: 95ce8c6 (tag v1.0) - the code that was deployed and tested in B8 and B9.
+  Later commits add only evidence, screenshots and this manifest (no code changes).
+  Tag final-release is placed on the last commit; "git diff v1.0 final-release -- app/ scripts/ tests/ docker-compose.yml Dockerfile" is empty.
+
+Endterm tag: endterm (also endterm-pre-defense)
+
+Host machine (OS, CPU, RAM): Ubuntu 22.04.5 LTS (native, dual boot), 8 CPU, 7.0 GiB RAM, 6.0 GiB swap
+
+Docker / Docker Compose version: Docker 29.10.1 (build c48360f) / Docker Compose v5.8.1
+
+MinIO endpoint (local run: http://localhost:9000): http://localhost:9000
+
+S3 bucket name (mask the middle if required): cwfb-bissembayeva-files (local MinIO, not public)
+
+Test start/end time with timezone: 2026-12-19 05:50 - 07:16 Asia/Almaty (UTC+05:00)
+
+Integration test result: pytest 6 passed in 4.49 s (2 botocore DeprecationWarnings, no effect).
+  First run: 5 passed, 1 failed (idempotent replay returned 201, test expects 200).
+  Fixed in app/main.py (commit ac36fe9): replay returns 200, new transfer returns 201.
+  Raw output: evidence/final/B7-pytest.txt, evidence/final/B7-pytest-after-fix.txt
+
+Worker-recovery test result: PASSED. Job db6c4314-b7f0-492c-8b84-1b608b38a540 claimed by worker-1 (RUNNING, attempts 1),
+  worker-1 killed at 06:33:54, lease (15 s) expired, worker-2 reclaimed it: VERIFIED, worker-2, attempts 2.
+  File BACKED_UP. Recovery took about 23 s. Raw output: evidence/final/B5-*.txt
+
+DB-node failure test result: one node down (yb2 stopped at 06:41:50 during load): 300/300 transfers succeeded, 0 errors,
+  one run had a stall (p95 15255.7 ms), leaders moved from 14/13/13 to 20/0/20, 30 tablets under-replicated, 0 unavailable,
+  total balance stayed 1200.00. After restart: 0 under-replicated, leaders back to 14/13/13.
+  Two nodes down (06:47:06): no majority, transfer HTTP 500 after 19.30 s, health HTTP 503. After restart: health 200,
+  3 nodes, total 1200.00, no lost or half-done transfers. Raw output: evidence/final/B6-*.txt
+
+Load-test result summary (50 transfers of 1.00 per level, unique Idempotency-Key, 3 nodes, 2 workers, WORKER_DELAY_SECONDS=0):
+  concurrency 1:  10.22 s, 4.89 req/s, median 197.92 ms, p95 236.5 ms, errors 0
+  concurrency 5:   4.66 s, 10.73 req/s, median 377.04 ms, p95 1027.22 ms, errors 0
+  concurrency 10:  5.49 s, 9.11 req/s, median 755.95 ms, p95 1913.85 ms, errors 0
+  After the test: 509 transfers, total balance 3320.00. All transfers use one sender account, so row locks
+  (SELECT ... FOR UPDATE) serialize them; more than 5 clients only adds waiting.
+  Raw output: evidence/final/B9-load-test.txt, graph: evidence/final/B9-load-graph.png
+
+Known limitations:
+  - All 3 YugabyteDB nodes run on one laptop, so this is not real fault tolerance against a host failure.
+    The UI counts the same host 3 times (24 vCPU / 13.31 GB).
+  - The laptop has 7.0 GiB RAM, less than the recommended 8 GB; extra swap was added.
+  - MinIO is a single node; the database and MinIO are not one transaction. A receipt can be PENDING for a short time
+    until a worker writes it.
+  - Backups are in the same MinIO and the same host; a persistent volume is not an offsite backup.
+  - The load test uses one hot sender account, so it measures lock waiting, not the full cluster capacity.
+
+Local deployment record (complete this part when you finish B8):
+
+Docker Compose project name: campus-wallet-backup
+  (clean clone in ~/cw-deploy, checkout tag v1.0, started with
+  docker compose -p campus-wallet-backup --profile cluster up -d --build, same volumes reused)
+
+Deployment smoke-test results (health, transfer, restore):
+  health: {"status":"ok","run_id":"CWFB-BISSEMBAYEVA-RUN01"}, 7 services Up, api healthy
+  transfer: 4004cb66-f3dd-4ed4-be44-e0907d41db54, HTTP 201, RECEIPT_READY, receipt BACKED_UP (499 bytes)
+  restore: file d9a2b59a-eb76-4401-b9e2-59a017724ec2, original deleted (HEAD 404), restore RESTORED,
+  sha256 0797f60e...732c identical, RESTORE TEST PASSED
+  Raw output: evidence/final/B8-smoke-transfer.txt, evidence/final/B8-smoke-restore.txt
+
+Redeploy result (data survived the restart): YES.
+  Before down: 11 accounts, 3320.00, 358 transfers, 728 MinIO objects.
+  After clean-clone deploy: the same numbers.
+  After smoke tests and a second down/up: 11 accounts, 3320.00, 359 transfers, 732 MinIO objects, exactly as expected.
+  Raw output: evidence/final/B8-pre-deploy.txt, B8-post-deploy.txt, B8-redeploy.txt, B8-logs.txt
