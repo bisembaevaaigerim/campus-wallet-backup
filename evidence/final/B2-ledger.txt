@@ -1,0 +1,1 @@
+[{"entry_id":"af655a13-0c9e-4143-b6ae-9970bb40c5d0","account_id":"46438f69-1a58-461e-a21d-0d658f22e388","direction":"CREDIT","amount":"25.00"},{"entry_id":"8cc11de0-1c49-4364-9b1d-500a810f4591","account_id":"3d2ff179-5252-4a6c-994e-9a8f02e867f9","direction":"DEBIT","amount":"25.00"}]

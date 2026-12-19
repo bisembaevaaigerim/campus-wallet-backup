@@ -1,0 +1,1 @@
+{"account_id":"3d2ff179-5252-4a6c-994e-9a8f02e867f9","owner_name":"Aigerim-CWFB-BISSEMBAYEVA-RUN01","balance":"1000.00","run_id":"CWFB-BISSEMBAYEVA-RUN01"}{"account_id":"46438f69-1a58-461e-a21d-0d658f22e388","owner_name":"Bob-CWFB-BISSEMBAYEVA-RUN01","balance":"100.00","run_id":"CWFB-BISSEMBAYEVA-RUN01"}
