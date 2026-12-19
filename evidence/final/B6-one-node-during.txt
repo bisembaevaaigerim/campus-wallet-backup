@@ -1,0 +1,17 @@
+DURING yb2 down 06:43:43
+ host 
+------
+ yb1
+ yb3
+(2 rows)
+
+         run_id          | total_balance 
+-------------------------+---------------
+ CWFB-BISSEMBAYEVA-RUN01 |       1200.00
+(1 row)
+
+        "owner_name": "Aigerim-CWFB-BISSEMBAYEVA-RUN01",
+        "balance": "625.00"
+--
+        "owner_name": "Bob-CWFB-BISSEMBAYEVA-RUN01",
+        "balance": "475.00"

@@ -1,0 +1,12 @@
+TWO-DOWN stop yb2+yb3 06:47:06
+stopped 06:47:11
+transfer attempt 06:47:21
+Internal Server Error
+HTTP 500 time 19.303888s
+curl exit code: 0
+read attempt 06:47:41
+Internal Server Error
+HTTP 500 time 0.007564s
+health 06:47:41
+{"detail":"Dependency unavailable: OperationalError"}
+HTTP 503

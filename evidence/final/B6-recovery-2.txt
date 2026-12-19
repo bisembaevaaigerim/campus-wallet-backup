@@ -1,0 +1,26 @@
+RECOVERY start yb2+yb3 06:48:33
+check 06:50:04
+{"status":"ok","run_id":"CWFB-BISSEMBAYEVA-RUN01"}
+HTTP 200
+ host 
+------
+ yb1
+ yb2
+ yb3
+(3 rows)
+
+         run_id          | accounts | total_balance 
+-------------------------+----------+---------------
+ CWFB-BISSEMBAYEVA-RUN01 |        5 |       1200.00
+(1 row)
+
+ two_down_transfers 
+--------------------
+                  0
+(1 row)
+
+        "owner_name": "Aigerim-CWFB-BISSEMBAYEVA-RUN01",
+        "balance": "625.00"
+--
+        "owner_name": "Bob-CWFB-BISSEMBAYEVA-RUN01",
+        "balance": "475.00"

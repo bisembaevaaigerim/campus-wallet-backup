@@ -1,0 +1,12 @@
+        "owner_name": "Aigerim-CWFB-BISSEMBAYEVA-RUN01",
+        "balance": "925.00"
+yb2 STOP 06:41:50
+yb2 stopped 06:41:50
+ host 
+------
+ yb1
+ yb2
+ yb3
+(3 rows)
+
+load finished 06:42:25

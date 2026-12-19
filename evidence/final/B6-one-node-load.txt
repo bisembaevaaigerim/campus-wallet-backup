@@ -1,0 +1,12 @@
+run 1 start 06:41:46
+{'requests': 50, 'concurrency': 5, 'seconds': 3.6, 'requests_per_second': 13.89, 'median_ms': 362.96, 'p95_ms': 418.89, 'errors': 0}
+run 2 start 06:41:50
+{'requests': 50, 'concurrency': 5, 'seconds': 18.07, 'requests_per_second': 2.77, 'median_ms': 296.92, 'p95_ms': 15255.7, 'errors': 0}
+run 3 start 06:42:08
+{'requests': 50, 'concurrency': 5, 'seconds': 3.87, 'requests_per_second': 12.91, 'median_ms': 374.19, 'p95_ms': 433.73, 'errors': 0}
+run 4 start 06:42:12
+{'requests': 50, 'concurrency': 5, 'seconds': 3.84, 'requests_per_second': 13.02, 'median_ms': 362.6, 'p95_ms': 470.74, 'errors': 0}
+run 5 start 06:42:17
+{'requests': 50, 'concurrency': 5, 'seconds': 3.67, 'requests_per_second': 13.64, 'median_ms': 352.64, 'p95_ms': 427.62, 'errors': 0}
+run 6 start 06:42:21
+{'requests': 50, 'concurrency': 5, 'seconds': 3.64, 'requests_per_second': 13.72, 'median_ms': 349.6, 'p95_ms': 415.43, 'errors': 0}

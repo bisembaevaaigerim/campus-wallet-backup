@@ -1,0 +1,18 @@
+BEFORE 2026-12-19 06:36:52
+         run_id          | accounts | total_balance 
+-------------------------+----------+---------------
+ CWFB-BISSEMBAYEVA-RUN01 |        5 |       1200.00
+(1 row)
+
+ host 
+------
+ yb1
+ yb2
+ yb3
+(3 rows)
+
+        "owner_name": "Aigerim-CWFB-BISSEMBAYEVA-RUN01",
+        "balance": "975.00"
+--
+        "owner_name": "Bob-CWFB-BISSEMBAYEVA-RUN01",
+        "balance": "125.00"

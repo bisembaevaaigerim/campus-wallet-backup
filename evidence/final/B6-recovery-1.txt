@@ -1,0 +1,14 @@
+yb2 START 06:45:27
+check 06:46:58
+ host 
+------
+ yb1
+ yb2
+ yb3
+(3 rows)
+
+         run_id          | total_balance 
+-------------------------+---------------
+ CWFB-BISSEMBAYEVA-RUN01 |       1200.00
+(1 row)
+
