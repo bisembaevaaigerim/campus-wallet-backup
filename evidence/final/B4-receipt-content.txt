@@ -1,0 +1,19 @@
+{
+    "amount": "25.00",
+    "from_account": "3d2ff179-5252-4a6c-994e-9a8f02e867f9",
+    "ledger": [
+        {
+            "account_id": "46438f69-1a58-461e-a21d-0d658f22e388",
+            "amount": "25.00",
+            "direction": "CREDIT"
+        },
+        {
+            "account_id": "3d2ff179-5252-4a6c-994e-9a8f02e867f9",
+            "amount": "25.00",
+            "direction": "DEBIT"
+        }
+    ],
+    "run_id": "CWFB-BISSEMBAYEVA-RUN01",
+    "to_account": "46438f69-1a58-461e-a21d-0d658f22e388",
+    "transfer_id": "0962efbf-a34f-43e7-89b7-6cba0af211d9"
+}

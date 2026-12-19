@@ -1,0 +1,3 @@
+5fc50e31fb45c2c1296d6e13ed0ee0136064a6dfd29b1dcf07abcbef05c5c66f  receipt-original.json
+5fc50e31fb45c2c1296d6e13ed0ee0136064a6dfd29b1dcf07abcbef05c5c66f  receipt-backup.json
+IDENTICAL
