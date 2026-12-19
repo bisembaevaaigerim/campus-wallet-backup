@@ -1,0 +1,20 @@
+start 06:23:43.030160094
+        "account_id": "ce5b16aa-0de4-4b85-acf9-0f1371fceaab",
+        "owner_name": "Poor-CWFB-BISSEMBAYEVA-RUN01",
+        "balance": "20.00"
+    },
+--
+        "account_id": "00270038-05c8-42ec-9af8-bf9aee56fd10",
+        "owner_name": "Receiver1-CWFB-BISSEMBAYEVA-RUN01",
+        "balance": "0.00"
+    },
+--
+        "account_id": "0b154ecc-975a-47db-adaf-d2ed341c0f03",
+        "owner_name": "Receiver2-CWFB-BISSEMBAYEVA-RUN01",
+        "balance": "80.00"
+    }
+        idempotency_key         | amount |    status     
+--------------------------------+--------+---------------
+ race-B-CWFB-BISSEMBAYEVA-RUN01 |  80.00 | RECEIPT_READY
+(1 row)
+
