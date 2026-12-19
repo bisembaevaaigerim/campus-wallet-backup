@@ -1,0 +1,24 @@
+POST-DEPLOY 2026-12-19 07:07:00
+         run_id          | accounts | total_balance 
+-------------------------+----------+---------------
+ CWFB-BISSEMBAYEVA-RUN01 |       11 |       3320.00
+(1 row)
+
+         run_id          | transfers 
+-------------------------+-----------
+ CWFB-BISSEMBAYEVA-RUN01 |       358
+(1 row)
+
+ file_kind |  status   | count 
+-----------+-----------+-------
+ RECEIPT   | BACKED_UP |   358
+ UPLOAD    | BACKED_UP |     1
+ UPLOAD    | RESTORED  |     5
+(3 rows)
+
+Total Objects: 728
+   Total Size: 358106
+local     campus-wallet-backup_minio-data
+local     campus-wallet-backup_yb1-data
+local     campus-wallet-backup_yb2-data
+local     campus-wallet-backup_yb3-data

@@ -1,0 +1,9 @@
+SERVICE           STATUS
+api               Up About a minute (healthy)
+backup-worker-1   Up About a minute
+backup-worker-2   Up About a minute
+minio             Up About a minute
+yb1               Up About a minute
+yb2               Up About a minute
+yb3               Up About a minute
+{"status":"ok","run_id":"CWFB-BISSEMBAYEVA-RUN01"}

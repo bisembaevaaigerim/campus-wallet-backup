@@ -1,0 +1,9 @@
+SMOKE-RESTORE 2026-12-19 07:08:48
+{"file_id":"d9a2b59a-eb76-4401-b9e2-59a017724ec2","sha256":"0797f60ecb73b25214b4d81a4f68f58d0cb94d2455d5e40a5d43f212aa50732c","status":"UPLOADED","run_id":"CWFB-BISSEMBAYEVA-RUN01"}{"file":{"file_id":"d9a2b59a-eb76-4401-b9e2-59a017724ec2","run_id":"CWFB-BISSEMBAYEVA-RUN01","owner_name":"b8-smoke","original_name":"b8-sample.txt","file_kind":"UPLOAD","transfer_id":null,"sha256":"0797f60ecb73b25214b4d81a4f68f58d0cb94d2455d5e40a5d43f212aa50732c","size_bytes":49,"status":"BACKED_UP"},"backup_job":{"status":"VERIFIED","worker_id":"worker-2","attempts":1,"last_error":null}}0797f60ecb73b25214b4d81a4f68f58d0cb94d2455d5e40a5d43f212aa50732c  b8-sample.txt
+ORIGINAL_KEY=originals/CWFB-BISSEMBAYEVA-RUN01/d9a2b59a-eb76-4401-b9e2-59a017724ec2/b8-sample.txt
+Deleted original object for the recovery exercise: originals/CWFB-BISSEMBAYEVA-RUN01/d9a2b59a-eb76-4401-b9e2-59a017724ec2/b8-sample.txt
+
+aws: [ERROR]: An error occurred (404) when calling the HeadObject operation: Not Found
+{"file_id":"d9a2b59a-eb76-4401-b9e2-59a017724ec2","status":"RESTORED","restored_key":"restored/CWFB-BISSEMBAYEVA-RUN01/d9a2b59a-eb76-4401-b9e2-59a017724ec2/b8-sample.txt","sha256":"0797f60ecb73b25214b4d81a4f68f58d0cb94d2455d5e40a5d43f212aa50732c"}0797f60ecb73b25214b4d81a4f68f58d0cb94d2455d5e40a5d43f212aa50732c  b8-sample.txt
+0797f60ecb73b25214b4d81a4f68f58d0cb94d2455d5e40a5d43f212aa50732c  b8-restored.txt
+RESTORE TEST PASSED
