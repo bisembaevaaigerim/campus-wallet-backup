@@ -1,0 +1,15 @@
+RECONCILE 2026-12-19 06:52:25
+         run_id          | total_balance 
+-------------------------+---------------
+ CWFB-BISSEMBAYEVA-RUN01 |       1200.00
+(1 row)
+
+ transfers | ledger_entries 
+-----------+----------------
+       352 |            704
+(1 row)
+
+ transfer_id | entries | debits | credits | net 
+-------------+---------+--------+---------+-----
+(0 rows)
+
