@@ -133,3 +133,14 @@ Persistent Docker volumes are not backups. The three database containers on one 
 - You must understand and be able to modify every part of the submitted code.
 
 The source is syntax-checked reference code. Each student must run their own integration, recovery, failure, and deployment tests and submit actual results.
+
+## Final deployment notes (Bissembayeva Aigerim, CWFB-BISSEMBAYEVA-RUN01)
+
+- New YugabyteDB volumes (yb2-data, yb3-data) are created owned by root, but yugabyted runs as UID 10001 with group 0. If yb2/yb3 restart with "Permission denied: /home/yugabyte/yb_data/conf", fix ownership once:
+  docker compose --profile cluster run --rm --no-deps --user root --entrypoint chown yb2 -R 10001:0 /home/yugabyte/yb_data
+  (repeat for yb3). The image has no group named yugabyte, so use numeric IDs.
+- After editing .env, reload it in the shell (set -a; source .env; set +a). Shell variables override .env in Docker Compose.
+- Use DATABASE_URL with all three hosts and target_session_attrs=any so the API survives the loss of one database node.
+- For the worker lease test use docker compose kill, not stop: the worker runs as PID 1 and ignores SIGTERM, so stop waits 10 seconds and the job can finish before the crash.
+- Idempotent replays of POST /transfers return 200 OK; a newly created transfer returns 201 Created.
+- To redeploy from a clean clone and keep the same volumes, run Compose with the same project name: docker compose -p campus-wallet-backup --profile cluster up -d --build
