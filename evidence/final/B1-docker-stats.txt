@@ -1,0 +1,10 @@
+NAME                                     CPU %     MEM USAGE / LIMIT     MEM %
+campus-wallet-backup-yb2-1               5.65%     382MiB / 7.043GiB     5.30%
+campus-wallet-backup-yb3-1               5.57%     378.5MiB / 7.043GiB   5.25%
+campus-wallet-backup-backup-worker-1-1   0.00%     50.69MiB / 7.043GiB   0.70%
+campus-wallet-backup-api-1               0.20%     62.12MiB / 7.043GiB   0.86%
+campus-wallet-backup-minio-1             0.03%     85.62MiB / 7.043GiB   1.19%
+campus-wallet-backup-yb1-1               21.04%    612.1MiB / 7.043GiB   8.49%
+               total        used        free      shared  buff/cache   available
+Память:      7,0Gi       4,3Gi       334Mi       597Mi       2,4Gi       2,2Gi
+Подкачка:      6,0Gi        36Mi       6,0Gi
